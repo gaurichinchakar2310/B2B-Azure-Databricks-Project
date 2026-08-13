@@ -1,0 +1,2 @@
+spark.sql("CREATE DATABASE IF NOT EXISTS b2b_silver")
+spark.sql("CREATE DATABASE IF NOT EXISTS b2b_gold")
